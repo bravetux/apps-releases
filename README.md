@@ -1,4 +1,4 @@
-\# Apps Releases
+# Apps Releases
 
 
 
@@ -10,17 +10,12 @@ This repository hosts compiled builds (APK). Source code lives in each app's own
 
 
 
-\## Available Apps
+## Available Apps
 
-
-
-| App | Description | Platforms | Latest Release | Source |  Last Updated |
-
-| --- | --- | --- | --- | --- |
-
-| RoadKeep | Track your trips | APK | Repo | Private (App source is private) | Dec 5 2026 |
-
-| ExpenseTracker | Track your expenses | APK | Repo | Private (App source is private) | Dec 5 2026 |
+| App | Description | Platforms | Latest Release | Source | Last Updated |
+| --- | --- | --- | --- | --- | --- |
+| RoadKeep | Track your trips | APK | Repo | Private (App source is private) | Dec 5, 2026 |
+| ExpenseTracker | Track your expenses | APK | Repo | Private (App source is private) | Dec 5, 2026 |
 
 
 
