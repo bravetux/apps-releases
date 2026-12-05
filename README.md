@@ -1,12 +1,11 @@
 # Apps Releases
 
-
-
 Official download page for the applications published by @bravetux.
 
-
-
-This repository hosts compiled builds (APK). Source code lives in each app's own repository.
+This repository hosts compiled builds (APK). 
+Source code lives in each app's own repository.
+The Data is completely local to your phone.
+The app doesnt need internet to work.
 
 
 
